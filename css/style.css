@@ -1,0 +1,203 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    max-width:1200px;
+}
+
+.calculator,
+.history{
+
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:25px;
+    border:1px solid rgba(255,255,255,.25);
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+
+}
+
+.calculator h2{
+    color:#fff;
+    font-weight:700;
+}
+
+.history h4{
+    color:#fff;
+    margin-bottom:20px;
+}
+
+input{
+
+    height:50px !important;
+    border-radius:12px !important;
+    font-size:18px !important;
+
+}
+
+.result{
+
+    height:70px;
+    background:#fff;
+    border-radius:15px;
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    padding-right:20px;
+    font-size:30px;
+    font-weight:bold;
+    color:#0d6efd;
+    overflow:auto;
+
+}
+
+button{
+
+    height:50px;
+    font-size:18px !important;
+    font-weight:600 !important;
+    border-radius:12px !important;
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+    box-shadow:0 8px 18px rgba(0,0,0,.25);
+
+}
+
+#historyList{
+
+    height:500px;
+    overflow-y:auto;
+    background:#fff;
+    border-radius:15px;
+    padding:15px;
+
+}
+
+.history-item{
+
+    background:#f8f9fa;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:10px;
+    border-left:5px solid #0d6efd;
+    word-wrap:break-word;
+    transition:.3s;
+
+}
+
+.history-item:hover{
+
+    background:#e9ecef;
+    transform:translateX(5px);
+
+}
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#0d6efd;
+    border-radius:20px;
+
+}
+
+.dark-mode{
+
+    background:#121212 !important;
+    transition:.4s;
+
+}
+
+.dark-mode .calculator,
+.dark-mode .history{
+
+    background:#1f1f1f;
+    color:#fff;
+
+}
+
+.dark-mode input{
+
+    background:#2b2b2b;
+    color:#fff;
+    border:1px solid #555;
+
+}
+
+.dark-mode .result{
+
+    background:#2d2d2d;
+    color:#00ff99;
+
+}
+
+.dark-mode #historyList{
+
+    background:#2b2b2b;
+
+}
+
+.dark-mode .history-item{
+
+    background:#3a3a3a;
+    color:#fff;
+    border-left:5px solid #00ff99;
+
+}
+
+@media(max-width:992px){
+
+.history{
+
+margin-top:25px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.calculator,
+.history{
+
+padding:20px;
+
+}
+
+button{
+
+font-size:15px !important;
+
+}
+
+.result{
+
+font-size:24px;
+
+}
+
+}

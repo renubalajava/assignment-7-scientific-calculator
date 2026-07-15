@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="container py-5">
+
+<div class="row">
+
+<!-- Calculator -->
+
+<div class="col-lg-8">
+
+<div class="calculator shadow">
+
+<h2 class="text-center mb-4">
+🧮 Scientific Calculator
+</h2>
+
+<input type="number" id="num1"
+class="form-control mb-3"
+placeholder="Enter First Number">
+
+<input type="number" id="num2"
+class="form-control mb-4"
+placeholder="Enter Second Number">
+
+<div id="result" class="result mb-4">
+0
+</div>
+
+<div class="row g-2">
+
+<!-- Basic -->
+
+<div class="col-3"><button onclick="add()" class="btn btn-primary w-100">+</button></div>
+
+<div class="col-3"><button onclick="subtract()" class="btn btn-primary w-100">-</button></div>
+
+<div class="col-3"><button onclick="multiply()" class="btn btn-primary w-100">*</button></div>
+
+<div class="col-3"><button onclick="divide()" class="btn btn-primary w-100">/</button></div>
+
+<div class="col-3"><button onclick="percentage()" class="btn btn-success w-100">%</button></div>
+
+<div class="col-3"><button onclick="power()" class="btn btn-success w-100">xʸ</button></div>
+
+<div class="col-3"><button onclick="square()" class="btn btn-success w-100">x²</button></div>
+
+<div class="col-3"><button onclick="cube()" class="btn btn-success w-100">x³</button></div>
+
+<div class="col-3"><button onclick="sqrtValue()" class="btn btn-warning w-100">√</button></div>
+
+<div class="col-3"><button onclick="cbrtValue()" class="btn btn-warning w-100">∛</button></div>
+
+<div class="col-3"><button onclick="reciprocal()" class="btn btn-warning w-100">1/x</button></div>
+
+<div class="col-3"><button onclick="factorial()" class="btn btn-warning w-100">x!</button></div>
+
+<div class="col-3"><button onclick="sinValue()" class="btn btn-info w-100">sin</button></div>
+
+<div class="col-3"><button onclick="cosValue()" class="btn btn-info w-100">cos</button></div>
+
+<div class="col-3"><button onclick="tanValue()" class="btn btn-info w-100">tan</button></div>
+
+<div class="col-3"><button onclick="logValue()" class="btn btn-info w-100">log</button></div>
+
+<div class="col-3"><button onclick="lnValue()" class="btn btn-secondary w-100">ln</button></div>
+
+<div class="col-3"><button onclick="piValue()" class="btn btn-secondary w-100">π</button></div>
+
+<div class="col-3"><button onclick="eValue()" class="btn btn-secondary w-100">e</button></div>
+
+<div class="col-3"><button onclick="randomValue()" class="btn btn-secondary w-100">Rand</button></div>
+
+</div>
+
+<hr>
+
+<div class="d-flex flex-wrap gap-2">
+
+<button onclick="copyResult()" class="btn btn-outline-success">
+<i class="bi bi-copy"></i>
+Copy Result
+</button>
+
+<button onclick="copyHistory()" class="btn btn-outline-primary">
+<i class="bi bi-clipboard"></i>
+Copy History
+</button>
+
+<button onclick="clearHistory()" class="btn btn-outline-danger">
+Clear History
+</button>
+
+<button onclick="clearAll()" class="btn btn-dark">
+Clear
+</button>
+
+<button onclick="toggleTheme()" class="btn btn-warning">
+🌙 Theme
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- History -->
+
+<div class="col-lg-4">
+
+<div class="history shadow">
+
+<h4 class="text-center">
+History
+</h4>
+
+<div id="historyList">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
